@@ -1,26 +1,34 @@
+/* src/app/globals.css */
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* -- الهوية اللونية التي اعتمدتها -- */
+  --background: #FDECEF;       /* الخلفية الفاتحة للجسم */
+  --foreground: #cd345a;     /* النص الداكن للجسم */
+  
+  --primary: #F787A5;        /* وردي/مرجاني زاهٍ للأزرار والروابط */
+  
+  --card-background: #FFFFFF;  /* أبيض نقي لخلفية البطاقات */
+  --card-foreground: #A13D56; /* لون النص داخل البطاقات */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --muted: #888888;          /* رمادي متوسط للنصوص الثانوية */
+  --accent: #FDE2EE;         /* وردي فاتح جدًا للمسات الجمالية */
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* -- ألوان معكوسة مخصصة للشريط العلوي والفوتر -- */
+  --dark-background: var(--foreground); /* خلفية داكنة (نفس لون النص الأساسي) */
+  --dark-foreground: var(--background); /* نص فاتح (نفس لون الخلفية الأساسية) */
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(1080deg);
+  }
 }

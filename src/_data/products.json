@@ -1,0 +1,153 @@
+[
+   {
+    "id": 1,
+    "name": "كريم العناية الفائقة للمناطق الحساسة",
+    "price": 95,
+    "rating": 5,
+    "packageId": 100,
+    "originalPrice": null,
+    "imageUrls": ["/images/product-1.png", "/images/product-2.png", "/images/product-3.png"],
+    "category": "تفتيح وعناية بالبكيني",
+    "categorySlug": "bikini-care",
+    "description": "كريم مصمم خصيصًا للعناية بالبشرة في المناطق الحساسة. يساعد على تفتيح وتنعيم البشرة.",
+    "isFeatured": true,
+    "hasGoldenSeal": true,
+    "expertChoice": "اخترت هذا الكريم تحديداً لأنه يجمع بين فعالية التفتيح اللطيفة والترطيب العميق. تركيبته خالية من المواد القاسية، مما يجعله آمناً تماماً ومثالياً للاستخدام اليومي لتحقيق أفضل النتائج بدون أي تهيج.",
+    "reviews": [],
+    "attributes": [
+      { "name": "الاهتمام", "value": "التفتيح" },
+      { "name": "المنطقة", "value": "المناطق الحساسة" }
+    ],
+    "stock": 8,
+    "salesCount": 173,
+    "viewersCount": 24
+  },
+  {
+    "id": 2,
+    "name": "مقشر لطيف للمناطق الحساسة",
+    "price": 70,
+    "rating": 4,
+    "packageId": 100,
+    "originalPrice": 90,
+    "imageUrls": ["/images/product-2.png", "/images/product-1.png", "/images/product-3.png"],
+    "category": "تفتيح وعناية بالبكيني",
+    "categorySlug": "bikini-care",
+    "description": "مقشر بتركيبة ناعمة لإزالة الجلد الميت وتفتيح البشرة بلطف.",
+    "isFeatured": false,
+    "hasGoldenSeal": false,
+    "reviews": [],
+    "attributes": [
+      { "name": "الاهتمام", "value": "التقشير" },
+      { "name": "المنطقة", "value": "المناطق الحساسة" }
+    ],
+    "stock": 15,
+    "salesCount": 98,
+    "viewersCount": 12
+  },
+   {
+    "id": 3,
+    "name": "سيروم فيتامين سي لتفتيح البشرة",
+    "price": 85,
+    "rating": 5,
+    "originalPrice": 120,
+    "imageUrls": ["/images/product-3.png", "/images/product-1.png", "/images/product-2.png"],
+    "category": "روتين يومي للبشرة",
+    "categorySlug": "daily-routine",
+    "description": "سيروم غني بفيتامين سي النقي ومضادات الأكسدة لإشراقة فورية.",
+    "isFeatured": true,
+    "reviews": [
+      { 
+        "id": 1, 
+        "author": "نورة", 
+        "rating": 5, 
+        "comment": "ممتاز جدًا! بشرتي أصبحت أكثر نضارة وإشراقًا بعد أسبوعين فقط من الاستخدام.",
+        "images": ["/images/product-1.png", "/images/product-2.png"]
+      }
+    ],
+    "attributes": [
+        { "name": "الاهتمام", "value": "النضارة" },
+        { "name": "نوع البشرة", "value": "كل الأنواع" }
+    ],
+    "stock": 5,
+    "salesCount": 250,
+    "viewersCount": 41
+  },
+  {
+    "id": 4,
+    "name": "غسول الوجه بحمض الهيالورونيك",
+    "price": 65,
+    "rating": 4,
+    "originalPrice": null,
+    "imageUrls": ["/images/product-1.png", "/images/product-2.png", "/images/product-3.png"],
+    "category": "روتين يومي للبشرة",
+    "categorySlug": "daily-routine",
+    "description": "غسول يومي ينظف البشرة بعمق مع الحفاظ على ترطيبها.",
+    "isFeatured": false,
+    "reviews": [],
+    "attributes": [
+        { "name": "الاهتمام", "value": "الترطيب" },
+        { "name": "نوع البشرة", "value": "جافة" },
+        { "name": "نوع البشرة", "value": "عادية" }
+    ],
+    "stock": 25,
+    "salesCount": 112,
+    "viewersCount": 18
+  },
+  {
+    "id": 5,
+    "name": "مجموعة علاج جلد الأوزة",
+    "price": 150,
+    "rating": 5,
+    "originalPrice": 190,
+    "imageUrls": ["/images/product-2.png", "/images/product-3.png", "/images/product-1.png"],
+    "category": "علاج جلد الأوزة",
+    "categorySlug": "strawberry-skin",
+    "description": "مجموعة متكاملة تحتوي على مقشر كيميائي ولوشن مرطب.",
+    "isFeatured": true,
+    "reviews": [],
+    "attributes": [
+      { "name": "الاهتمام", "value": "جلد الأوزة" },
+      { "name": "المنطقة", "value": "الجسم" }
+    ],
+    "stock": 3,
+    "salesCount": 88,
+    "viewersCount": 33
+  },
+  {
+    "id": 100,
+    "name": "المجموعة الكاملة للعناية بالمناطق الحساسة",
+    "price": 150,
+    "rating": 5,
+    "originalPrice": 165,
+    "isPackage": true,
+    "imageUrls": ["/images/product-3.png", "/images/product-1.png", "/images/product-2.png"],
+    "category": "تفتيح وعناية بالبكيني",
+    "categorySlug": "bikini-care",
+    "description": "احصلي على روتين العناية الكامل بالمناطق الحساسة بسعر لا يضاهى!",
+    "reviews": [],
+    "attributes": [
+        { "name": "الاهتمام", "value": "التفتيح" },
+        { "name": "الاهتمام", "value": "التقشير" },
+        { "name": "المنطقة", "value": "المناطق الحساسة" }
+    ],
+    "stock": 12,
+    "salesCount": 150,
+    "viewersCount": 29
+  },
+  {
+    "id": 200,
+    "name": "مرطب الشفاه بالكرز",
+    "price": 19,
+    "rating": 5,
+    "originalPrice": 35,
+    "imageUrls": ["/images/product-3.png"],
+    "category": "عروض",
+    "categorySlug": "offers",
+    "description": "مرطب شفاه غني بزبدة الشيا ونكهة الكرز الطبيعية.",
+    "isOrderBump": true,
+    "reviews": [],
+    "stock": 50,
+    "salesCount": 480,
+    "viewersCount": 7
+  }
+]
